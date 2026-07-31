@@ -231,3 +231,126 @@ nav{
 }
 
 }
+/* Dashboard */
+
+.dashboard{
+
+padding:50px 8%;
+
+}
+
+.dashboard h1{
+
+margin-bottom:30px;
+
+font-size:40px;
+
+}
+
+.dashboard-cards{
+
+display:grid;
+
+grid-template-columns:repeat(4,1fr);
+
+gap:25px;
+
+margin-bottom:50px;
+
+}
+
+.dashboard-card{
+
+background:#123223;
+
+padding:30px;
+
+border-radius:15px;
+
+text-align:center;
+
+transition:.3s;
+
+}
+
+.dashboard-card:hover{
+
+transform:translateY(-8px);
+
+box-shadow:0 0 20px rgba(57,211,83,.4);
+
+}
+
+.dashboard-card h2{
+
+font-size:40px;
+
+color:#39d353;
+
+}
+
+.dashboard-card p{
+
+margin-top:10px;
+
+}
+
+table{
+
+width:100%;
+
+border-collapse:collapse;
+
+margin-top:20px;
+
+background:#123223;
+
+border-radius:15px;
+
+overflow:hidden;
+
+}
+
+table th{
+
+background:#1a472f;
+
+padding:18px;
+
+}
+
+table td{
+
+padding:18px;
+
+text-align:center;
+
+border-top:1px solid rgba(255,255,255,.1);
+
+}
+
+table tr:hover{
+
+background:#1d3b2d;
+
+}
+
+@media(max-width:900px){
+
+.dashboard-cards{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:600px){
+
+.dashboard-cards{
+
+grid-template-columns:1fr;
+
+}
+
+}
