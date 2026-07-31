@@ -350,6 +350,85 @@ grid-template-columns:repeat(2,1fr);
 .dashboard-cards{
 
 grid-template-columns:1fr;
+    /* LOGIN */
+
+.login-container{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+height:100vh;
+
+background:#081b12;
+
+}
+
+.login-box{
+
+width:400px;
+
+background:#123223;
+
+padding:40px;
+
+border-radius:20px;
+
+text-align:center;
+
+box-shadow:0 0 25px rgba(57,211,83,.25);
+
+}
+
+.login-box h1{
+
+color:#39d353;
+
+margin-bottom:10px;
+
+}
+
+.login-box p{
+
+margin-bottom:25px;
+
+color:#ddd;
+
+}
+
+.login-box input{
+
+width:100%;
+
+padding:15px;
+
+margin:12px 0;
+
+border:none;
+
+border-radius:10px;
+
+font-size:16px;
+
+}
+
+.login-box button{
+
+width:100%;
+
+margin-top:20px;
+
+}
+
+.login-box a{
+
+color:#39d353;
+
+text-decoration:none;
+
+}
 
 }
 
